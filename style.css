@@ -1,0 +1,76 @@
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: 0;
+}
+.weatherform{
+    margin: 20px;
+}
+.cityInput{
+    padding: 10px;
+    font-size: 2rem;
+    font-weight: bold;
+    border-radius: 10px;
+    width: 300px;
+    margin: 10px;
+    border: 2px solid hsl(0, 0%, 20%,.3);
+}
+button[type="submit"]{
+    cursor: pointer;
+    padding: 10px ;
+    margin: 10px;
+    border-radius: 5px;
+    border: none;
+    color: black;
+    background-color: rgba(0, 255, 255, 0.702);
+    transition: .5s ease;
+    font-weight: bold;
+}
+button[type="submit"]:hover{
+    background-color: rgba(26, 139, 139, 0.512);
+
+}
+.card{
+    background: linear-gradient(165deg,orange,purple);
+    padding: 60px;
+    border-radius: 15px;
+    box-shadow: 2px 2px 5px black;
+    min-width: 300px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+h1{
+    font-size: 3.5rem;
+    margin-top: 0;
+    margin-bottom: 25px;
+}
+p{
+    font-size: 1.5rem;
+    margin: 5px 0;
+}
+.citydisplay,.tempdisplay{
+    font-size: 3.5rem;
+    font-weight: bold;
+    color: rgba(0, 0, 0, 0.616);
+    margin-bottom: 25px;
+}
+.humd{
+    font-weight: bold;
+    margin-bottom: 25px;
+}
+.sky{
+    font-style: italic;
+    font-size: 1.2rem;
+    font-weight: bold;
+}
+.emoji{
+    margin: 0;
+    font-size: 7.5rem;
+}
+.error{
+    font-size: 2.5rem;
+    font-weight: bold;
+}
